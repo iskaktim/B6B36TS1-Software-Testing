@@ -1,0 +1,308 @@
+{
+  "graphId" : null,
+  "name" : "New model",
+  "description" : "",
+  "publishStatus" : 0,
+  "folderId" : null,
+  "ownerId" : null,
+  "readUsersIds" : [ ],
+  "categories" : [ ],
+  "start" : {
+    "innerId" : 1,
+    "description" : "",
+    "name" : "START",
+    "x" : -350,
+    "y" : -250,
+    "categories" : [ ],
+    "attributes" : [ ],
+    "viewModifier" : {
+      "priority" : 1,
+      "nodeSize" : "default",
+      "nodeFillColor" : "default",
+      "nodeOutlineColor" : "default",
+      "edgeColor" : "default",
+      "label" : null
+    }
+  },
+  "nodes" : [ {
+    "innerId" : 2,
+    "description" : "",
+    "name" : "A",
+    "x" : -330,
+    "y" : -130,
+    "categories" : [ ],
+    "attributes" : [ ],
+    "viewModifier" : {
+      "priority" : 1,
+      "nodeSize" : "default",
+      "nodeFillColor" : "default",
+      "nodeOutlineColor" : "default",
+      "edgeColor" : "default",
+      "label" : null
+    }
+  }, {
+    "innerId" : 3,
+    "description" : "",
+    "name" : "B",
+    "x" : -340,
+    "y" : 0,
+    "categories" : [ ],
+    "attributes" : [ ],
+    "viewModifier" : {
+      "priority" : 1,
+      "nodeSize" : "default",
+      "nodeFillColor" : "default",
+      "nodeOutlineColor" : "default",
+      "edgeColor" : "default",
+      "label" : null
+    }
+  }, {
+    "innerId" : 4,
+    "description" : "",
+    "name" : "C",
+    "x" : -290,
+    "y" : 140,
+    "categories" : [ ],
+    "attributes" : [ ],
+    "viewModifier" : {
+      "priority" : 1,
+      "nodeSize" : "default",
+      "nodeFillColor" : "default",
+      "nodeOutlineColor" : "default",
+      "edgeColor" : "default",
+      "label" : null
+    }
+  }, {
+    "innerId" : 5,
+    "description" : "",
+    "name" : "D",
+    "x" : -90,
+    "y" : 160,
+    "categories" : [ ],
+    "attributes" : [ ],
+    "viewModifier" : {
+      "priority" : 1,
+      "nodeSize" : "default",
+      "nodeFillColor" : "default",
+      "nodeOutlineColor" : "default",
+      "edgeColor" : "default",
+      "label" : null
+    }
+  }, {
+    "innerId" : 6,
+    "description" : "",
+    "name" : "E",
+    "x" : 0,
+    "y" : 20,
+    "categories" : [ ],
+    "attributes" : [ ],
+    "viewModifier" : {
+      "priority" : 1,
+      "nodeSize" : "default",
+      "nodeFillColor" : "default",
+      "nodeOutlineColor" : "default",
+      "edgeColor" : "default",
+      "label" : null
+    }
+  }, {
+    "innerId" : 7,
+    "description" : "",
+    "name" : "F",
+    "x" : 79,
+    "y" : 229,
+    "categories" : [ ],
+    "attributes" : [ ],
+    "viewModifier" : {
+      "priority" : 1,
+      "nodeSize" : "default",
+      "nodeFillColor" : "default",
+      "nodeOutlineColor" : "default",
+      "edgeColor" : "default",
+      "label" : null
+    }
+  }, {
+    "innerId" : 8,
+    "description" : "",
+    "name" : "G",
+    "x" : 150,
+    "y" : -20,
+    "categories" : [ ],
+    "attributes" : [ ],
+    "viewModifier" : {
+      "priority" : 1,
+      "nodeSize" : "default",
+      "nodeFillColor" : "default",
+      "nodeOutlineColor" : "default",
+      "edgeColor" : "default",
+      "label" : null
+    }
+  }, {
+    "innerId" : 9,
+    "description" : "",
+    "name" : "H",
+    "x" : 330,
+    "y" : 30,
+    "categories" : [ ],
+    "attributes" : [ ],
+    "viewModifier" : {
+      "priority" : 1,
+      "nodeSize" : "default",
+      "nodeFillColor" : "default",
+      "nodeOutlineColor" : "default",
+      "edgeColor" : "default",
+      "label" : null
+    }
+  }, {
+    "innerId" : 10,
+    "description" : "",
+    "name" : "I",
+    "x" : 239,
+    "y" : 229,
+    "categories" : [ ],
+    "attributes" : [ ],
+    "viewModifier" : {
+      "priority" : 1,
+      "nodeSize" : "default",
+      "nodeFillColor" : "default",
+      "nodeOutlineColor" : "default",
+      "edgeColor" : "default",
+      "label" : null
+    }
+  } ],
+  "edges" : [ {
+    "innerId" : 1,
+    "description" : "",
+    "source" : 1,
+    "target" : 2,
+    "categories" : [ ],
+    "attributes" : [ ],
+    "viewModifier" : {
+      "priority" : 1,
+      "nodeSize" : "default",
+      "nodeFillColor" : "default",
+      "nodeOutlineColor" : "default",
+      "edgeColor" : "default",
+      "label" : null
+    }
+  }, {
+    "innerId" : 2,
+    "description" : "",
+    "source" : 2,
+    "target" : 3,
+    "categories" : [ ],
+    "attributes" : [ ],
+    "viewModifier" : {
+      "priority" : 1,
+      "nodeSize" : "default",
+      "nodeFillColor" : "default",
+      "nodeOutlineColor" : "default",
+      "edgeColor" : "default",
+      "label" : null
+    }
+  }, {
+    "innerId" : 3,
+    "description" : "",
+    "source" : 3,
+    "target" : 4,
+    "categories" : [ ],
+    "attributes" : [ ],
+    "viewModifier" : {
+      "priority" : 1,
+      "nodeSize" : "default",
+      "nodeFillColor" : "default",
+      "nodeOutlineColor" : "default",
+      "edgeColor" : "default",
+      "label" : null
+    }
+  }, {
+    "innerId" : 4,
+    "description" : "",
+    "source" : 4,
+    "target" : 5,
+    "categories" : [ ],
+    "attributes" : [ ],
+    "viewModifier" : {
+      "priority" : 1,
+      "nodeSize" : "default",
+      "nodeFillColor" : "default",
+      "nodeOutlineColor" : "default",
+      "edgeColor" : "default",
+      "label" : null
+    }
+  }, {
+    "innerId" : 5,
+    "description" : "",
+    "source" : 5,
+    "target" : 6,
+    "categories" : [ ],
+    "attributes" : [ ],
+    "viewModifier" : {
+      "priority" : 1,
+      "nodeSize" : "default",
+      "nodeFillColor" : "default",
+      "nodeOutlineColor" : "default",
+      "edgeColor" : "default",
+      "label" : null
+    }
+  }, {
+    "innerId" : 6,
+    "description" : "",
+    "source" : 5,
+    "target" : 7,
+    "categories" : [ ],
+    "attributes" : [ ],
+    "viewModifier" : {
+      "priority" : 1,
+      "nodeSize" : "default",
+      "nodeFillColor" : "default",
+      "nodeOutlineColor" : "default",
+      "edgeColor" : "default",
+      "label" : null
+    }
+  }, {
+    "innerId" : 7,
+    "description" : "",
+    "source" : 6,
+    "target" : 8,
+    "categories" : [ ],
+    "attributes" : [ ],
+    "viewModifier" : {
+      "priority" : 1,
+      "nodeSize" : "default",
+      "nodeFillColor" : "default",
+      "nodeOutlineColor" : "default",
+      "edgeColor" : "default",
+      "label" : null
+    }
+  }, {
+    "innerId" : 8,
+    "description" : "",
+    "source" : 8,
+    "target" : 9,
+    "categories" : [ ],
+    "attributes" : [ ],
+    "viewModifier" : {
+      "priority" : 1,
+      "nodeSize" : "default",
+      "nodeFillColor" : "default",
+      "nodeOutlineColor" : "default",
+      "edgeColor" : "default",
+      "label" : null
+    }
+  }, {
+    "innerId" : 9,
+    "description" : "",
+    "source" : 7,
+    "target" : 10,
+    "categories" : [ ],
+    "attributes" : [ ],
+    "viewModifier" : {
+      "priority" : 1,
+      "nodeSize" : "default",
+      "nodeFillColor" : "default",
+      "nodeOutlineColor" : "default",
+      "edgeColor" : "default",
+      "label" : null
+    }
+  } ]
+}

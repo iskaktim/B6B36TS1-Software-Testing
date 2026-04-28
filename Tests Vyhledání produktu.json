@@ -1,0 +1,50 @@
+{
+  "testSetName": "Vyhledání produktu",
+  "graphName": "Vyhledání produktu",
+  "algorithmType": "PCT",
+  "tdl": 2,
+  "reduction": false,
+  "showNodes": false,
+  "testPaths": [
+    {
+      "testPathId": 1,
+      "values": [
+        {
+          "edgeId": 1
+        },
+        {
+          "edgeId": 2
+        },
+        {
+          "edgeId": 3
+        },
+        {
+          "edgeId": 4
+        },
+        {
+          "edgeId": 6
+        }
+      ]
+    },
+    {
+      "testPathId": 2,
+      "values": [
+        {
+          "edgeId": 1
+        },
+        {
+          "edgeId": 2
+        },
+        {
+          "edgeId": 3
+        },
+        {
+          "edgeId": 5
+        },
+        {
+          "edgeId": 7
+        }
+      ]
+    }
+  ]
+}
