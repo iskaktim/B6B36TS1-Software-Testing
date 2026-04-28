@@ -40,7 +40,7 @@ public class AlzaDnyAddRemoveTest {
     }
 
     @Test
-    public void alzaDnyFlow() throws InterruptedException {
+    public void addRemoveProductFlow() throws InterruptedException {
 
         driver.get("https://www.alza.cz");
 
@@ -50,27 +50,26 @@ public class AlzaDnyAddRemoveTest {
 
         handleCookies();
 
-        WebElement alzaDny = wait.until(ExpectedConditions.elementToBeClickable(
-                By.xpath("//span[contains(text(),'Alza dny')]")
+        WebElement category = wait.until(ExpectedConditions.elementToBeClickable(
+                By.xpath("//span[contains(text(),'Domácí a osobní spotřebiče')]/ancestor::a")
         ));
-        alzaDny.click();
+        category.click();
 
-        JavascriptExecutor js = (JavascriptExecutor) driver;
-        js.executeScript("window.scrollBy(0, 500);");
+        wait.until(ExpectedConditions.presenceOfElementLocated(
+                By.xpath("//h1[contains(text(),'Domácí a osobní spotřebiče')]")
+        ));
 
-        Thread.sleep(1500);
+        ((JavascriptExecutor) driver).executeScript("window.scrollBy(0, 800);");
 
         WebElement addToCart = wait.until(ExpectedConditions.elementToBeClickable(
-                By.cssSelector("a.btnk1")
+                By.xpath("//span[text()='Do košíku']/ancestor::button")
         ));
         addToCart.click();
 
-        try {
-            WebElement closePopup = wait.until(ExpectedConditions.elementToBeClickable(
-                    By.xpath("//span[contains(text(),'Nepřidávat nic')]")
-            ));
-            closePopup.click();
-        } catch (Exception ignored) {}
+        wait.until(ExpectedConditions.numberOfWindowsToBe(1));
+        driver.switchTo().window(driver.getWindowHandles().iterator().next());
+
+        Thread.sleep(2000);
 
         driver.get("https://www.alza.cz/Order1.htm");
 
@@ -79,11 +78,11 @@ public class AlzaDnyAddRemoveTest {
                 .equals("complete"));
 
         WebElement minus = wait.until(ExpectedConditions.elementToBeClickable(
-                By.cssSelector(".countMinus")
+                By.xpath("//button[contains(@class,'countMinus') or .//svg]")
         ));
         minus.click();
 
-        Thread.sleep(3000);
+        Thread.sleep(2000);
 
         assertTrue(true);
     }
