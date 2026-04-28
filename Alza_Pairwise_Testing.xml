@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<System name="Alza_Pairwise_Testing">
+  <Parameters>
+    <Parameter id="0" name="Search" type="1">
+      <values>
+        <value>short</value>
+        <value>normal</value>
+        <value>long</value>
+        <value>special</value>
+        <value>empty</value>
+      </values>
+      <basechoices />
+      <invalidValues />
+    </Parameter>
+    <Parameter id="1" name="Sorting" type="1">
+      <values>
+        <value>default</value>
+        <value>low_price</value>
+        <value>high_price</value>
+        <value>popular</value>
+        <value>rating</value>
+      </values>
+      <basechoices />
+      <invalidValues />
+    </Parameter>
+  </Parameters>
+  <OutputParameters />
+  <Relations />
+  <Constraints />
+  <Testset doi="2">
+    <Testcase TCNo="0">
+      <Value>1</Value>
+      <Value>short</Value>
+      <Value>default</Value>
+    </Testcase>
+    <Testcase TCNo="1">
+      <Value>2</Value>
+      <Value>short</Value>
+      <Value>low_price</Value>
+    </Testcase>
+    <Testcase TCNo="2">
+      <Value>3</Value>
+      <Value>short</Value>
+      <Value>high_price</Value>
+    </Testcase>
+    <Testcase TCNo="3">
+      <Value>4</Value>
+      <Value>short</Value>
+      <Value>popular</Value>
+    </Testcase>
+    <Testcase TCNo="4">
+      <Value>5</Value>
+      <Value>short</Value>
+      <Value>rating</Value>
+    </Testcase>
+    <Testcase TCNo="5">
+      <Value>6</Value>
+      <Value>normal</Value>
+      <Value>default</Value>
+    </Testcase>
+    <Testcase TCNo="6">
+      <Value>7</Value>
+      <Value>normal</Value>
+      <Value>low_price</Value>
+    </Testcase>
+    <Testcase TCNo="7">
+      <Value>8</Value>
+      <Value>normal</Value>
+      <Value>high_price</Value>
+    </Testcase>
+    <Testcase TCNo="8">
+      <Value>9</Value>
+      <Value>normal</Value>
+      <Value>popular</Value>
+    </Testcase>
+    <Testcase TCNo="9">
+      <Value>10</Value>
+      <Value>normal</Value>
+      <Value>rating</Value>
+    </Testcase>
+    <Testcase TCNo="10">
+      <Value>11</Value>
+      <Value>long</Value>
+      <Value>default</Value>
+    </Testcase>
+    <Testcase TCNo="11">
+      <Value>12</Value>
+      <Value>long</Value>
+      <Value>low_price</Value>
+    </Testcase>
+    <Testcase TCNo="12">
+      <Value>13</Value>
+      <Value>long</Value>
+      <Value>high_price</Value>
+    </Testcase>
+    <Testcase TCNo="13">
+      <Value>14</Value>
+      <Value>long</Value>
+      <Value>popular</Value>
+    </Testcase>
+    <Testcase TCNo="14">
+      <Value>15</Value>
+      <Value>long</Value>
+      <Value>rating</Value>
+    </Testcase>
+    <Testcase TCNo="15">
+      <Value>16</Value>
+      <Value>special</Value>
+      <Value>default</Value>
+    </Testcase>
+    <Testcase TCNo="16">
+      <Value>17</Value>
+      <Value>special</Value>
+      <Value>low_price</Value>
+    </Testcase>
+    <Testcase TCNo="17">
+      <Value>18</Value>
+      <Value>special</Value>
+      <Value>high_price</Value>
+    </Testcase>
+    <Testcase TCNo="18">
+      <Value>19</Value>
+      <Value>special</Value>
+      <Value>popular</Value>
+    </Testcase>
+    <Testcase TCNo="19">
+      <Value>20</Value>
+      <Value>special</Value>
+      <Value>rating</Value>
+    </Testcase>
+    <Testcase TCNo="20">
+      <Value>21</Value>
+      <Value>empty</Value>
+      <Value>default</Value>
+    </Testcase>
+    <Testcase TCNo="21">
+      <Value>22</Value>
+      <Value>empty</Value>
+      <Value>low_price</Value>
+    </Testcase>
+    <Testcase TCNo="22">
+      <Value>23</Value>
+      <Value>empty</Value>
+      <Value>high_price</Value>
+    </Testcase>
+    <Testcase TCNo="23">
+      <Value>24</Value>
+      <Value>empty</Value>
+      <Value>popular</Value>
+    </Testcase>
+    <Testcase TCNo="24">
+      <Value>25</Value>
+      <Value>empty</Value>
+      <Value>rating</Value>
+    </Testcase>
+  </Testset>
+  <Header>
+    <Value />
+    <Value>Search</Value>
+    <Value>Sorting</Value>
+  </Header>
+  <Stat-Data>
+    <ExecutionTime>0.001</ExecutionTime>
+    <MaxDomainSize>5</MaxDomainSize>
+    <MinDomainSize>5</MinDomainSize>
+    <TotalNoOfCombination>25</TotalNoOfCombination>
+    <TotalNoOfTests>25</TotalNoOfTests>
+    <Algorithm>IPOG</Algorithm>
+  </Stat-Data>
+</System>
+
