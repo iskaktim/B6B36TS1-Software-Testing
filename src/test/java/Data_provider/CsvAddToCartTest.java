@@ -81,13 +81,6 @@ public class CsvAddToCartTest {
         ));
         addBtn.click();
 
-        try {
-            WebElement skip = wait.until(ExpectedConditions.elementToBeClickable(
-                    By.xpath("//span[contains(text(),'Nepřidávat nic')]")
-            ));
-            skip.click();
-        } catch (Exception ignored) {}
-
         driver.get("https://www.alza.cz/Order1.htm");
 
         wait.until(d -> ((JavascriptExecutor)d)

@@ -10,7 +10,7 @@ import java.time.Duration;
 
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
-public class AlzaDnyAddRemoveTest {
+public class AlzaAddRemoveProductTest {
 
     private static WebDriver driver;
     private static WebDriverWait wait;
