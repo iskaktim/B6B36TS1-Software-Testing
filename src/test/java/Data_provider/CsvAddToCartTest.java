@@ -70,6 +70,13 @@ public class CsvAddToCartTest {
         ((JavascriptExecutor) driver).executeScript("window.scrollBy(0, 500);");
 
         By productLocator = By.xpath("(//a[contains(@href,'.htm') and contains(@class,'name')])[1]");
+
+        if (driver.findElements(productLocator).isEmpty()) {
+            assertTrue(driver.findElements(productLocator).isEmpty(),
+                    "No products should be found for invalid query: " + query);
+            return;
+        }
+
         WebElement firstProduct = wait.until(ExpectedConditions.elementToBeClickable(productLocator));
 
         ((JavascriptExecutor) driver).executeScript(

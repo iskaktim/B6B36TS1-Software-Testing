@@ -5,6 +5,7 @@ import org.openqa.selenium.*;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.chrome.ChromeOptions;
 import org.openqa.selenium.support.ui.*;
+import static org.junit.jupiter.api.Assertions.*;
 
 import java.time.Duration;
 
@@ -50,7 +51,14 @@ public class SortByPriceTest {
                 By.cssSelector("input[data-testid='searchInput']")
         ));
 
+        assertTrue(search.isDisplayed(),
+                "Search input should be visible");
+
         search.sendKeys("lego");
+
+        assertEquals("lego", search.getAttribute("value"),
+                "Search input should contain typed text");
+
         search.sendKeys(Keys.ENTER);
 
         JavascriptExecutor js = (JavascriptExecutor) driver;
@@ -63,6 +71,9 @@ public class SortByPriceTest {
         WebElement sort = wait.until(ExpectedConditions.elementToBeClickable(
                 By.cssSelector("a[data-sort-name='PriceAscending']")
         ));
+
+        assertTrue(sort.isDisplayed(),
+                "Price ascending sort button should be visible");
 
         sort.click();
 

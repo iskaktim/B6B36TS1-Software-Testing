@@ -50,6 +50,9 @@ public class AddToCartTest {
                 By.cssSelector("input[data-testid='searchInput']")
         ));
 
+        assertTrue(search.isDisplayed(),
+                "Search input should be visible");
+
         search.sendKeys("nintendo");
         search.sendKeys(Keys.ENTER);
 
@@ -57,6 +60,9 @@ public class AddToCartTest {
         WebElement firstProduct = wait.until(ExpectedConditions.visibilityOfElementLocated(
                 By.cssSelector(".browsingitem")
         ));
+
+        assertTrue(firstProduct.isDisplayed(),
+                "First product should be visible");
 
         ((JavascriptExecutor) driver).executeScript(
                 "arguments[0].scrollIntoView({block: 'center'});", firstProduct
@@ -85,6 +91,9 @@ public class AddToCartTest {
         WebElement buyButton = wait.until(ExpectedConditions.elementToBeClickable(
                 By.cssSelector("button[data-testid='buy-button-button']")
         ));
+
+        assertTrue(buyButton.isDisplayed(),
+                "Buy button should be visible");
 
         js.executeScript("arguments[0].scrollIntoView({block: 'center'});", buyButton);
         Thread.sleep(1000);

@@ -9,7 +9,7 @@ import org.openqa.selenium.support.ui.*;
 import java.time.Duration;
 import java.util.List;
 
-import static org.junit.jupiter.api.Assertions.assertTrue;
+import static org.junit.jupiter.api.Assertions.*;
 
 public class SearchValidTest {
 
@@ -53,7 +53,14 @@ public class SearchValidTest {
                 By.cssSelector("input[data-testid='searchInput']")
         ));
 
+        assertTrue(search.isDisplayed(),
+                "Search input should be visible");
+
         search.sendKeys("iPhone");
+
+        assertEquals("iPhone", search.getAttribute("value"),
+                "Search input should contain typed text");
+
         search.sendKeys(Keys.ENTER);
 
         List<WebElement> results = wait.until(
@@ -62,9 +69,13 @@ public class SearchValidTest {
                 )
         );
 
-        assertTrue(results.size() > 0);
+        assertFalse(results.isEmpty(),
+                "Search should return at least one product");
 
         WebElement last = results.get(results.size() - 1);
+
+        assertTrue(last.isDisplayed(),
+                "Last product should be displayed before scrolling");
 
         ((JavascriptExecutor) driver).executeScript(
                 "arguments[0].scrollIntoView({behavior: 'smooth', block: 'center'});",
@@ -72,5 +83,8 @@ public class SearchValidTest {
         );
 
         Thread.sleep(3000);
+
+        assertTrue(last.isDisplayed(),
+                "Last product should still be visible after scrolling");
     }
 }

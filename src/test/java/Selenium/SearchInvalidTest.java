@@ -50,8 +50,15 @@ public class SearchInvalidTest {
                 By.cssSelector("input[data-testid='searchInput']")
         ));
 
+        assertTrue(search.isDisplayed(),
+                "Search input should be visible");
+
         String invalidQuery = "@#$%";
         search.sendKeys(invalidQuery);
+
+        assertEquals(invalidQuery, search.getAttribute("value"),
+                "Search input should contain invalid query");
+
         search.sendKeys(Keys.ENTER);
 
         wait.until(ExpectedConditions.urlContains("search"));

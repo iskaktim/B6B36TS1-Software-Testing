@@ -64,6 +64,10 @@ public class AlzaAddRemoveProductTest {
         WebElement addToCart = wait.until(ExpectedConditions.elementToBeClickable(
                 By.xpath("//span[text()='Do košíku']/ancestor::button")
         ));
+
+        assertTrue(addToCart.isDisplayed(),
+                "Add to cart button should be visible");
+
         addToCart.click();
 
         wait.until(ExpectedConditions.numberOfWindowsToBe(1));
@@ -80,10 +84,10 @@ public class AlzaAddRemoveProductTest {
         WebElement minus = wait.until(ExpectedConditions.elementToBeClickable(
                 By.xpath("//button[contains(@class,'countMinus') or .//svg]")
         ));
+        assertTrue(minus.isDisplayed(),
+                "Minus button should be visible in cart");
         minus.click();
 
         Thread.sleep(2000);
-
-        assertTrue(true);
     }
 }
